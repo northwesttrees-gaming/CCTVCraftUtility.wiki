@@ -29,4 +29,4 @@ This page contains NBT names and the use of these variables for blocks.
 ### TEXT NBT
 | Type | Name | Use | Required? | Method? |
 | --- | --- | --- | --- | --- |
-| STRIN?G | cctvcraftEnergyGridClass | This groups blocks into grid classes for tired grids | Yes | Manual, Block Added/Placed |
+| STR | cctvcraftEnergyGridClass | This groups blocks into grid classes for tired grids | Yes | Manual, Block Added/Placed |
