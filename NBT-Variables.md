@@ -1,7 +1,7 @@
-# Overview
+# OVERVIEW
 This page contains NBT names and the use of these variables for blocks.
-# Block NBT
-### Math NBT
+# BLOCK NBT
+### MATH NBT
 | Type | Name | Use | Required? | Method? |
 | --- | --- | --- | --- | --- |
 | INT | cctvcraftEnergyStorage | The blocks storage for CCE | Yes | Manual - Block Added/Placed |
