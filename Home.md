@@ -1,4 +1,4 @@
-## Welcome to the official CCTVCraft 5 Utility wiki!  
+## The Official CCTVCraft 5 Utility Wiki!
   
 Here you will find documentation about our Minecraft modification.  
   
