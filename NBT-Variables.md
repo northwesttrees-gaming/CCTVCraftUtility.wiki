@@ -5,9 +5,15 @@
 | [Item NBT](https://github.com/northwesttrees-gaming/CCTVCraftUtility/wiki/NBT-Variables#item-nbt)|
 
 ## Overview
+| [Top](https://github.com/northwesttrees-gaming/CCTVCraftUtility/wiki/NBT-Variables#) |
+| --- |
+
 This page contains NBT names and the use of these variables for blocks.
 
 ## Block NBT
+| [Top](https://github.com/northwesttrees-gaming/CCTVCraftUtility/wiki/NBT-Variables#) |
+| --- |
+
 | Type | Name | Use | Required? | Method? |
 | --- | --- | --- | --- | --- |
 | INT | cctvcraftEnergyStorage | The blocks storage for CCE | Yes | Manual, Block Added/Placed |
@@ -30,6 +36,9 @@ This page contains NBT names and the use of these variables for blocks.
 | STR | cctvcraftEnergyGridClass | This groups blocks into grid classes for tired grids | Yes | Manual, Block Added/Placed |
 
 ## Item NBT
+| [Top](https://github.com/northwesttrees-gaming/CCTVCraftUtility/wiki/NBT-Variables#) |
+| --- |
+
 | Type | Name | Use | Required? | Method? |
 | --- | --- | --- | --- | --- |
 | INT | cctvcraftEnergyStorage | The items storage for CCE | Yes | Manual, Item Crafting/Inventory Tick |
