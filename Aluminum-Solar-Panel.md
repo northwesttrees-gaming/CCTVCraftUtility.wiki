@@ -11,6 +11,15 @@ The Aluminum Solar Panel is a low grid tier energy generator. It generates energ
 | [Top](https://github.com/northwesttrees-gaming/CCTVCraft5Utility/wiki/Aluminum-Solar-Panel#) |
 | --- |
 
+### Crafting Table
+![Aluminum Solar Panel Crafting Recipe](https://raw.githubusercontent.com/northwesttrees-gaming/CCTVCraft5Utility/refs/heads/main/Wiki/Recipes/Crafting/aluminum_solar_panel_crafting.png)
+| Amount | Item | Tag |
+| --- | --- | --- |
+| 4 | [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft5Utility/wiki/Aluminum-Ingot) | ``c:ingots/aluminum`` |
+| 3 | [Solar Cells](https://github.com/northwesttrees-gaming/CCTVCraft5Utility/wiki/Solar-Cell) | ``cctvcraft_utility:components/solar_cell`` |
+| 1 | [Aluminum Cable](https://github.com/northwesttrees-gaming/CCTVCraft5Utility/wiki/Aluminum-Cable) | ``cctvcraft_utility:cables/aluminum`` |
+| 1 | [Clock](https://minecraft.wiki/w/Clock) | ``cctvcraft_utility:components/clock`` |
+
 ## Usage
 | [Top](https://github.com/northwesttrees-gaming/CCTVCraft5Utility/wiki/Aluminum-Solar-Panel#) |
 | --- |
