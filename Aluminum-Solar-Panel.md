@@ -27,7 +27,7 @@ The Aluminum Solar Panel is a low grid tier energy generator. It generates energ
 ### Cables
 The block can connect to Aluminum Cables from the bottom of the block.  
 ### Devices and Batteries
-This can send the energy to other devices through cables or to a battery block to store for later use.
+This can send the energy to other devices through cables or to a battery blocks to store for when the energy is needed such as during the night.
 ### Aluminum Battery
 It's also possible to store a small amount of energy to an Aluminum Battery which can be discharged in other devices directly.
 
@@ -35,8 +35,8 @@ It's also possible to store a small amount of energy to an Aluminum Battery whic
 | [Top](https://github.com/northwesttrees-gaming/CCTVCraft5Utility/wiki/Aluminum-Solar-Panel#) |
 | --- |
 
-The block will only generate energy between the world time 22300 and 13701.  
-The amount of energy during these hours is based on the weather in the world.
+The block will only generate energy between the world tick time 22300 (4:18 AM) and 13701 (5:50 PM). 
+The amount of energy during these time is based on the weather in the world during the day.
 
 | Weather | Energy |
 | --- | --- |
