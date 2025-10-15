@@ -1,3 +1,5 @@
+## Energy Generators
+These are blocks that can generate energy.
 | Icon | Wiki Page |
 | --- | --- |
 | ![Icon 1](https://raw.githubusercontent.com/northwesttrees-gaming/CCTVCraft5Utility/refs/heads/main/Wiki/Icons/Blocks/aluminum_coal_generator_icon.png) | [Aluminum Coal Generator](https://github.com/northwesttrees-gaming/CCTVCraft5Utility/wiki/Aluminum-Coal-Generator) |
