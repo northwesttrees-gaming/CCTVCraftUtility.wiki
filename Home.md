@@ -1,4 +1,4 @@
-Welcome to the Official CCTVCraft 5 Utility wiki!
+Welcome to the cfficial CCTVCraft 5 Utility wiki!
 
 ## Blocks
 | Icon | Wiki Page |
